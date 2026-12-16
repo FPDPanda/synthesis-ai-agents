@@ -1,6 +1,6 @@
 # 🧠 SynthesisAIAgents — Orchestrator Prototype
 
-![.NET](https://img.shields.io/badge/.NET-8.0-blueviolet)
+![.NET](https://img.shields.io/badge/.NET-10.0-blueviolet)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
 ![Coverage](https://img.shields.io/badge/coverage-97%25-green)
 
@@ -99,7 +99,7 @@ synthesis-ai-agents/
 
 ## 🧰 Run Locally
 ### Requirements
-- .NET 8 SDK  
+- .NET 10 SDK  
 - AWS credentials (optional, for Comprehend tools)  
 
 ### Setup
